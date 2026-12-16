@@ -15,3 +15,6 @@ La aplicación utiliza un conjunto de datos almacenado en un archivo CSV (`vehic
 - **Streamlit:** desarrollo de la interfaz web interactiva.
 - **Pandas:** lectura y manipulación de los datos.
 - **Plotly:** construcción de gráficos interactivos.
+
+## Aplicación desplegada
+- https://anuncio-venta-coches.onrender.com/
